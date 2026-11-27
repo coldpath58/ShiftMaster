@@ -1,12 +1,16 @@
 com\mycompany\shiftmaster\view\FormKaryawan$2.class
 com\mycompany\shiftmaster\model\KaryawanModel.class
+com\mycompany\shiftmaster\util\ShiftPatternGenerator$SlotKey.class
+com\mycompany\shiftmaster\util\ShiftPatternGenerator$KaryawanInfo.class
 com\mycompany\shiftmaster\util\hibernateutil.class
+com\mycompany\shiftmaster\util\ShiftPatternGenerator.class
 com\mycompany\shiftmaster\view\PanelPlottingJadwal.class
 com\mycompany\shiftmaster\service\JadwalService.class
 com\mycompany\shiftmaster\view\PanelTukarShift.class
 com\mycompany\shiftmaster\util\koneksi.class
 com\mycompany\shiftmaster\view\FormKaryawan.class
 com\mycompany\shiftmaster\view\FormKaryawan$1.class
+com\mycompany\shiftmaster\util\ShiftPatternGenerator$JadwalDraft.class
 com\mycompany\shiftmaster\view\PanelTukarShift$1.class
 com\mycompany\shiftmaster\controller\KaryawanController.class
 com\mycompany\shiftmaster\dao\JadwalDAO.class
